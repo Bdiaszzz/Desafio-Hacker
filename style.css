@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "VT323", monospace;
+    background-color: #000;
+    color: #00ff00;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    width: 100%;
+    padding: 40px;
+    background-color: #050505;
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4), inset 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+h1 {
+    font-size: 3.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px #00ff00;
+}
+
+h3 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+
+ul {
+    list-style-type: none;
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+li {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    border-left: 3px solid #00ff00;
+    padding-left: 15px;
+}
+
+
+ul ul {
+    margin: 10px 0 10px 20px;
+}
+
+ul ul li {
+    border-left: 1px solid #00ff00;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+
+input {
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    width: 150px;
+    font-family: "VT323", monospace;
+    font-size: 1.8rem;
+    text-align: center;
+    background-color: #0a0a0a;
+    color: #00ff00;
+    border: 2px solid #00ff00;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #00ff00;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 30px;
+    font-family: "VT323", monospace;
+    font-size: 1.6rem;
+    background-color: #00ff00;
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: black;
+    color: #00ff00;
+    box-shadow: 0 0 15px #00ff00;
+    transform: scale(1.05);
+
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-style: italic;
+}
